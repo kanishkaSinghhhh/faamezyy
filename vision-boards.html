@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vision Boards - Framezyy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Roboto', sans-serif; background:#f9f9f9; color:#000;}
+    header { display:flex; justify-content:space-between; align-items:center; padding:15px 30px; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.05); position:sticky; top:0; z-index:10; }
+    header h1 { font-family:'Montserrat', sans-serif; cursor:pointer; }
+    nav a { margin-left:20px; text-decoration:none; color:#000; font-weight:500; transition:color 0.3s; }
+    nav a:hover { color:#555; }
+    .product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:20px; padding:40px 20px; }
+    .product-card { background:#fff; border-radius:12px; padding:15px; text-align:center; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
+    .product-card img { width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:10px; }
+    .product-card h4 { margin:5px 0; font-family:'Montserrat',sans-serif; font-size:1rem; }
+    .product-card p { margin:5px 0; color:#555; }
+    .product-card button { margin-top:10px; padding:8px 15px; background:#000; color:#fff; border:none; border-radius:5px; cursor:pointer; transition:background 0.3s; }
+    .product-card button:hover { background:#333; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Framezyy</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="product-grid">
+  <div class="product-card">
+    <img src="https://good-hope.in/cdn/shop/files/Self_Love_Combo_5.png?v=1752834607&width=1445" alt="Vision Board 1">
+    <h4>Self Love Vision Board</h4>
+    <p>$15</p>
+    <button>Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://rukminim2.flixcart.com/image/480/640/jr3t5e80/poster/a/w/f/medium-stranger-things-poster-for-room-office-13-inch-x-19-inch-original-imafcww8v99r4qhh.jpeg?q=90" alt="Vision Board 2">
+    <h4>Stranger Things Poster</h4>
+    <p>$20</p>
+    <button>Add to Cart</button>
+  </div>
+  <!-- Add more products here -->
+</section>
+
+</body>
+</html>
